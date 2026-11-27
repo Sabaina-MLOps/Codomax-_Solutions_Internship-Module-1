@@ -65,10 +65,3 @@ This repository is intended for beginners and learners interested in understandi
 
 No advanced mathematics or previous machine learning experience is required to begin.
 
-## Disclaimer
-
-This repository is intended for educational purposes only. The examples and programmes are not validated clinical tools and must not be used to diagnose, treat, or make clinical decisions about patients.
-
-## Learning Progress
-
-This repository will be updated as I progress through the course, complete practical exercises, and develop healthcare-related AI projects.
